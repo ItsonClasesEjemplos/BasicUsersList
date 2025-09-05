@@ -1,0 +1,4 @@
+Modelos\User.class
+com\mycompany\usuarios\JakartaRestConfiguration.class
+com\mycompany\usuarios\resources\JakartaEE11Resource.class
+servlets\SvUsuarios.class
